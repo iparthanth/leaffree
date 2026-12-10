@@ -22,7 +22,10 @@ app.use(express.json({ limit: '1mb' }));
 
 const upload = multer({
   storage: multer.diskStorage({
-    destination: TMP_DIR,
+    destination: (req, file, cb) => {
+      fs.mkdirSync(TMP_DIR, { recursive: true });
+      cb(null, TMP_DIR);
+    },
     filename: (req, file, cb) => cb(null, `${Date.now()}-${crypto.randomBytes(6).toString('hex')}${path.extname(file.originalname || '').slice(0, 8)}`),
   }),
   limits: { fileSize: 30 * 1024 * 1024, files: 3000 },
