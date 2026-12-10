@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#14532d" />
+<title>LeafFree — leaf collection counter</title>
+<meta name="description" content="Count leaf photos by crop and disease while you collect them in the field." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314532d'/%3E%3Cpath d='M24 8C15 8 9 12 9 19c0 3 2 5 5 5 7 0 10-6 10-16Z' fill='%23bbf7d0'/%3E%3Cpath d='M11 24c2-5 5-8 9-10' stroke='%2314532d' stroke-width='1.6' fill='none'/%3E%3C/svg%3E" />
+<link rel="manifest" href="/manifest.webmanifest" />
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<div id="login" class="login hidden">
+  <form class="login-card" id="loginForm">
+    <div class="logo big"><span class="logo-mark">🍃</span> LeafFree</div>
+    <p class="muted">This collection is private. Enter the access code.</p>
+    <input id="loginCode" type="password" inputmode="text" autocomplete="current-password" placeholder="Access code" required />
+    <button class="btn primary" type="submit">Open collection</button>
+    <p class="tiny muted">The code is the <code>ACCESS_CODE</code> set on the server.</p>
+  </form>
+</div>
+
+<header class="topbar">
+  <div class="logo"><span class="logo-mark">🍃</span> LeafFree</div>
+  <div class="topbar-right">
+    <span id="modelPill" class="pill" title="Model status">Model: starting…</span>
+    <button id="wakeBtn" class="btn ghost small hidden" title="Wake the server">Wake</button>
+  </div>
+</header>
+
+<main>
+  <!-- CAMERA -->
+  <section class="view active" id="view-camera">
+    <div class="camera-layout">
+      <div class="camera-card">
+        <div class="camera-stage">
+          <video id="video" playsinline autoplay muted></video>
+          <div class="cam-overlay">
+            <div class="cam-top">
+              <button id="cropChip" class="crop-chip idle">Scan crop</button>
+              <span id="scanState" class="scan-state">Camera idle</span>
+            </div>
+            <div class="reticle"><span></span><span></span><span></span><span></span></div>
+            <div class="cam-bottom">
+              <div class="count-badge"><b id="camTotal">0</b><span>photos</span></div>
+              <button id="shutter" class="shutter" aria-label="Take photo"><span></span></button>
+              <div class="count-badge review" title="Photos that need a human check"><b id="camReview">0</b><span>review</span></div>
+            </div>
+          </div>
+          <div id="camPlaceholder" class="cam-placeholder">
+            <p>Camera is off.</p>
+            <button id="startCam" class="btn primary">Start camera</button>
+            <p class="tiny">On a phone, allow camera access. HTTPS is required.</p>
+          </div>
+        </div>
+        <div class="camera-actions">
+          <label class="btn ghost small">
+            Use a photo
+            <input id="camFile" type="file" accept="image/*" capture="environment" hidden />
+          </label>
+          <button id="scanToggle" class="btn ghost small">Auto-scan crop: on</button>
+          <select id="lockedCropSelect" class="btn ghost small select" aria-label="Locked crop">
+            <option value="">Crop: Auto</option>
+          </select>
+        </div>
+        <div id="camResult" class="result-card hidden"></div>
+      </div>
+
+      <aside class="side-card">
+        <div class="side-head">
+          <h2>Live counts</h2>
+          <span id="countScope" class="pill soft">All crops</span>
+        </div>
+        <p class="muted small" id="sideHint">Point the camera at one leaf. The count updates after every photo.</p>
+        <div id="liveCounts" class="live-counts empty">No photos yet.</div>
+        <div class="side-totals">
+          <div><b id="sideTotal">0</b><span>total</span></div>
+          <div><b id="sideReady">0</b><span>journal ready</span></div>
+          <div><b id="sideReview">0</b><span>to review</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- UPLOAD -->
+  <section class="view" id="view-upload">
+    <div class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>Upload a batch</h2>
+          <p class="muted small">Select 1 to 3,000 photos. LeafFree counts each one and sorts it into crop / disease folders. The server never merges similar photos — only the exact same photo is skipped as a duplicate.</p>
+        </div>
+      </div>
+      <label class="dropzone" id="dropzone">
+        <input id="files" type="file" accept="image/*" multiple hidden />
+        <span class="drop-icon">＋</span>
+        <b>Choose photos or drop them here</b>
+        <span class="muted small">JPEG or PNG from the phone. Up to 30 MB each.</span>
+        <span id="fileCount" class="pill soft hidden"></span>
+      </label>
+      <div class="upload-controls">
+        <label class="field">
+          <span>Crop lock (optional)</span>
+          <select id="uploadCrop"><option value="">Auto-detect crop</option></select>
+        </label>
+        <button id="startUpload" class="btn primary" disabled>Start upload</button>
+        <button id="clearFiles" class="btn ghost" disabled>Clear</button>
+      </div>
+      <p id="uploadHint" class="hint tiny hidden"></p>
+    </div>
+
+    <div id="jobPanel" class="panel hidden">
+      <div class="job-head">
+        <h3 id="jobTitle">Processing…</h3>
+        <span id="jobEta" class="pill soft"></span>
+      </div>
+      <div class="progress"><div id="jobBar" class="progress-bar"></div></div>
+      <div class="stat-row">
+        <div class="stat"><b id="statDone">0</b><span>processed</span></div>
+        <div class="stat ok"><b id="statOk">0</b><span>counted</span></div>
+        <div class="stat warn"><b id="statDup">0</b><span>duplicates skipped</span></div>
+        <div class="stat bad"><b id="statFail">0</b><span>need a retake</span></div>
+      </div>
+      <p class="tiny muted">You can switch tabs. Processing continues on the server and the counts save as each photo finishes.</p>
+      <div id="jobFeed" class="feed"></div>
+    </div>
+  </section>
+
+  <!-- COLLECTION -->
+  <section class="view" id="view-collection">
+    <div class="collection-head">
+      <div>
+        <h2>Collection</h2>
+        <p class="muted small" id="collectionSummary">No photos yet.</p>
+      </div>
+      <div class="export-row">
+        <a class="btn ghost small" href="/api/export.csv" id="csvLink" download>CSV</a>
+        <a class="btn primary small" href="/api/export.zip" id="zipLink" download>Journal folder (ZIP)</a>
+      </div>
+    </div>
+
+    <div class="filters">
+      <select id="filterCrop"><option value="">All crops</option></select>
+      <select id="filterDisease"><option value="">All classes</option></select>
+      <select id="filterStatus">
+        <option value="">Any status</option>
+        <option value="verified">Verified</option>
+        <option value="auto">Auto (confident)</option>
+        <option value="review">Needs review</option>
+      </select>
+      <label class="check"><input type="checkbox" id="filterJournal" /> Journal issues only</label>
+      <button id="refreshCollection" class="btn ghost small">Refresh</button>
+    </div>
+
+    <div id="countTable" class="count-table"></div>
+    <div id="gallery" class="gallery"></div>
+    <div class="gallery-more"><button id="loadMore" class="btn ghost hidden">Load more</button></div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="view" id="view-guide">
+    <div class="panel prose">
+      <h2>How to collect good leaf photos</h2>
+      <ol>
+        <li>Scan the crop first. Move the phone slowly around the plant until the crop name appears at the top left. It locks automatically.</li>
+        <li>Fill the frame with <b>one</b> leaf. Keep other leaves out of the centre. The model reads the centre of the photo.</li>
+        <li>Hold still for a moment. A soft or dark photo is flagged, not counted as a disease.</li>
+        <li>Take several photos per class from different angles and in different light. Similar photos are welcome; only the exact same photo is skipped.</li>
+        <li>Check <b>Needs review</b> in the collection and correct any wrong label. Your correction is saved as verified.</li>
+      </ol>
+      <h2>What the model does</h2>
+      <p>LeafFree runs two models on the server. A small trained classifier is used first. If it is not confident, a CLIP zero-shot model compares the photo with text descriptions of every crop and disease. Every result carries a confidence score, and a weak result is marked for review. The app does not invent a class.</p>
+      <div id="modelInfo" class="model-grid"></div>
+      <p id="accuracyNote" class="small"></p>
+      <h2>Classes covered</h2>
+      <p id="classIntro" class="muted small"></p>
+      <div id="classList" class="class-list"></div>
+      <h2>Export for a journal</h2>
+      <p>The ZIP export gives you one folder per crop and one subfolder per class, plus <code>annotations.csv</code> and <code>manifest.json</code>. Photos with possible journal problems (low resolution, soft focus, bad light) are listed in the CSV and can be filtered in the Collection tab.</p>
+      <p class="small"><b>How to read confidence.</b> A photo is counted automatically only when the trained model is confident. "Needs review" means the model found a likely class but you should check it. A photo with no clear leaf, heavy blur or bad light is shown with the reason instead of a fake label.</p>
+      <p class="tiny muted">LeafFree is a field collection tool. Always confirm a diagnosis before publication or treatment.</p>
+    </div>
+  </section>
+</main>
+
+<nav class="tabbar">
+  <button class="tab active" data-view="camera"><span>◉</span>Camera</button>
+  <button class="tab" data-view="upload"><span>⇪</span>Upload</button>
+  <button class="tab" data-view="collection"><span>▦</span>Collection</button>
+  <button class="tab" data-view="guide"><span>ⓘ</span>Guide</button>
+</nav>
+
+<div id="toast" class="toast hidden"></div>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-card">
+    <button id="modalClose" class="modal-close" aria-label="Close">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>

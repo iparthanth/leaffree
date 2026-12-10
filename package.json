@@ -1,0 +1,26 @@
+{
+  "name": "leaffree",
+  "version": "2.0.0",
+  "description": "LeafFree - leaf crop and disease collector with live class counts",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "build:embeddings": "node scripts/build-text-embeddings.mjs",
+    "test": "node scripts/smoke-test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "archiver": "^8.0.0",
+    "express": "^4.22.3",
+    "multer": "^2.5.0",
+    "onnxruntime-node": "^1.31.1",
+    "sharp": "^0.35.6"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

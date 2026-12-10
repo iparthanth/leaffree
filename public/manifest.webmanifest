@@ -1,0 +1,15 @@
+{
+  "name": "LeafFree — leaf collection counter",
+  "short_name": "LeafFree",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8f5",
+  "theme_color": "#14532d",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%2314532d'/%3E%3Cpath d='M150 44C90 44 50 74 50 122c0 20 14 32 34 32 44 0 66-40 66-110Z' fill='%23bbf7d0'/%3E%3Cpath d='M66 158c12-32 32-52 60-66' stroke='%2314532d' stroke-width='9' fill='none'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

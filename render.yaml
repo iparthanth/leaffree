@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: leaffree
+    runtime: node
+    plan: starter
+    # Starter (not free) keeps the service awake. The free plan sleeps after
+    # 15 minutes of inactivity and cannot mount a disk, so photos would be
+    # lost on restart.
+    region: singapore
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    disk:
+      name: leaffree-data
+      mountPath: /var/data
+      sizeGB: 5
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATA_DIR
+        value: /var/data
+      - key: ACCESS_CODE
+        sync: false
+      # Optional tuning. Defaults are set in src/pipeline.js.
+      # - key: THRESHOLD_TRAINED
+      #   value: "0.60"

@@ -1,0 +1,14 @@
+node_modules/
+data/*
+!data/text-embeddings.json
+!data/eval-report.json
+.testdata/
+.eval/
+.emptycache/
+models-cache/
+testimg/
+scratch-*.mjs
+scratch-*.js
+*.log
+.DS_Store
+download.done
