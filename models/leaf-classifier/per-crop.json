@@ -1,0 +1,447 @@
+{
+ "dataset": "held-out split of public labelled leaf datasets",
+ "images": 2102,
+ "classes": 55,
+ "crops": 15,
+ "accuracy": 0.9543,
+ "reviewRate": 0.1323,
+ "autoRate": 0.8677,
+ "autoPrecision": 0.9934,
+ "thresholds": {
+  "trainedScore": 0.45,
+  "trainedAuto": 0.75,
+  "trainedMargin": 0.12
+ },
+ "perCrop": {
+  "apple": {
+   "images": 160,
+   "accuracy": 0.9812,
+   "reviewRate": 0.0875,
+   "autoRate": 0.9125,
+   "autoPrecision": 1.0
+  },
+  "banana": {
+   "images": 79,
+   "accuracy": 0.9873,
+   "reviewRate": 0.038,
+   "autoRate": 0.962,
+   "autoPrecision": 1.0
+  },
+  "chilli": {
+   "images": 80,
+   "accuracy": 0.975,
+   "reviewRate": 0.075,
+   "autoRate": 0.925,
+   "autoPrecision": 1.0
+  },
+  "citrus": {
+   "images": 40,
+   "accuracy": 1.0,
+   "reviewRate": 0.025,
+   "autoRate": 0.975,
+   "autoPrecision": 1.0
+  },
+  "cotton": {
+   "images": 120,
+   "accuracy": 0.9833,
+   "reviewRate": 0.0917,
+   "autoRate": 0.9083,
+   "autoPrecision": 1.0
+  },
+  "grape": {
+   "images": 160,
+   "accuracy": 0.9938,
+   "reviewRate": 0.0563,
+   "autoRate": 0.9437,
+   "autoPrecision": 1.0
+  },
+  "groundnut": {
+   "images": 160,
+   "accuracy": 0.875,
+   "reviewRate": 0.225,
+   "autoRate": 0.775,
+   "autoPrecision": 0.9919
+  },
+  "maize": {
+   "images": 160,
+   "accuracy": 0.9625,
+   "reviewRate": 0.0813,
+   "autoRate": 0.9187,
+   "autoPrecision": 0.9728
+  },
+  "mango": {
+   "images": 240,
+   "accuracy": 1.0,
+   "reviewRate": 0.0458,
+   "autoRate": 0.9542,
+   "autoPrecision": 1.0
+  },
+  "potato": {
+   "images": 110,
+   "accuracy": 0.9909,
+   "reviewRate": 0.1273,
+   "autoRate": 0.8727,
+   "autoPrecision": 0.9896
+  },
+  "pumpkin": {
+   "images": 40,
+   "accuracy": 1.0,
+   "reviewRate": 0.025,
+   "autoRate": 0.975,
+   "autoPrecision": 1.0
+  },
+  "rice": {
+   "images": 153,
+   "accuracy": 0.8562,
+   "reviewRate": 0.2876,
+   "autoRate": 0.7124,
+   "autoPrecision": 0.9725
+  },
+  "soybean": {
+   "images": 40,
+   "accuracy": 1.0,
+   "reviewRate": 0.05,
+   "autoRate": 0.95,
+   "autoPrecision": 1.0
+  },
+  "sugarcane": {
+   "images": 160,
+   "accuracy": 0.9563,
+   "reviewRate": 0.1313,
+   "autoRate": 0.8688,
+   "autoPrecision": 1.0
+  },
+  "tomato": {
+   "images": 400,
+   "accuracy": 0.9225,
+   "reviewRate": 0.23,
+   "autoRate": 0.77,
+   "autoPrecision": 0.9903
+  }
+ },
+ "perClass": {
+  "apple::apple_scab": {
+   "images": 40,
+   "accuracy": 0.975
+  },
+  "apple::black_rot": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "apple::cedar_apple_rust": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "apple::healthy": {
+   "images": 40,
+   "accuracy": 0.95
+  },
+  "banana::cordana_leaf_spot": {
+   "images": 21,
+   "accuracy": 1.0
+  },
+  "banana::healthy": {
+   "images": 18,
+   "accuracy": 1.0
+  },
+  "banana::yellow_sigatoka": {
+   "images": 40,
+   "accuracy": 0.975
+  },
+  "chilli::bacterial_leaf_spot": {
+   "images": 40,
+   "accuracy": 0.95
+  },
+  "chilli::healthy": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "citrus::greening": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "cotton::bacterial_blight": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "cotton::healthy": {
+   "images": 40,
+   "accuracy": 0.975
+  },
+  "cotton::leaf_curl_virus": {
+   "images": 40,
+   "accuracy": 0.975
+  },
+  "grape::black_rot": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "grape::esca": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "grape::healthy": {
+   "images": 40,
+   "accuracy": 0.975
+  },
+  "grape::leaf_spot": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "groundnut::early_leaf_spot": {
+   "images": 40,
+   "accuracy": 0.875
+  },
+  "groundnut::healthy": {
+   "images": 40,
+   "accuracy": 0.725
+  },
+  "groundnut::late_leaf_spot": {
+   "images": 40,
+   "accuracy": 0.925
+  },
+  "groundnut::rust": {
+   "images": 40,
+   "accuracy": 0.975
+  },
+  "maize::common_rust": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "maize::gray_leaf_spot": {
+   "images": 40,
+   "accuracy": 0.975
+  },
+  "maize::healthy": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "maize::northern_leaf_blight": {
+   "images": 40,
+   "accuracy": 0.875
+  },
+  "mango::anthracnose": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "mango::bacterial_black_spot": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "mango::healthy": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "mango::leaf_gall": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "mango::powdery_mildew": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "mango::sooty_mould": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "potato::early_blight": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "potato::healthy": {
+   "images": 30,
+   "accuracy": 0.9667
+  },
+  "potato::late_blight": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "pumpkin::powdery_mildew": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "rice::bacterial_leaf_blight": {
+   "images": 40,
+   "accuracy": 0.825
+  },
+  "rice::brown_spot": {
+   "images": 40,
+   "accuracy": 0.8
+  },
+  "rice::healthy": {
+   "images": 26,
+   "accuracy": 1.0
+  },
+  "rice::leaf_smut": {
+   "images": 7,
+   "accuracy": 0.8571
+  },
+  "rice::tungro": {
+   "images": 40,
+   "accuracy": 0.85
+  },
+  "soybean::healthy": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "sugarcane::healthy": {
+   "images": 40,
+   "accuracy": 0.95
+  },
+  "sugarcane::red_rot": {
+   "images": 40,
+   "accuracy": 0.95
+  },
+  "sugarcane::rust": {
+   "images": 40,
+   "accuracy": 0.95
+  },
+  "sugarcane::yellow_leaf_disease": {
+   "images": 40,
+   "accuracy": 0.975
+  },
+  "tomato::bacterial_spot": {
+   "images": 40,
+   "accuracy": 0.975
+  },
+  "tomato::early_blight": {
+   "images": 40,
+   "accuracy": 0.8
+  },
+  "tomato::healthy": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "tomato::late_blight": {
+   "images": 40,
+   "accuracy": 0.85
+  },
+  "tomato::leaf_mold": {
+   "images": 40,
+   "accuracy": 0.95
+  },
+  "tomato::mosaic_virus": {
+   "images": 40,
+   "accuracy": 1.0
+  },
+  "tomato::septoria_leaf_spot": {
+   "images": 40,
+   "accuracy": 0.925
+  },
+  "tomato::spider_mite_damage": {
+   "images": 40,
+   "accuracy": 0.925
+  },
+  "tomato::target_spot": {
+   "images": 40,
+   "accuracy": 0.85
+  },
+  "tomato::yellow_leaf_curl": {
+   "images": 40,
+   "accuracy": 0.95
+  }
+ },
+ "topConfusions": [
+  {
+   "truth": "rice::tungro",
+   "predicted": "rice::bacterial_leaf_blight",
+   "count": 6
+  },
+  {
+   "truth": "groundnut::healthy",
+   "predicted": "groundnut::early_leaf_spot",
+   "count": 6
+  },
+  {
+   "truth": "maize::northern_leaf_blight",
+   "predicted": "maize::gray_leaf_spot",
+   "count": 5
+  },
+  {
+   "truth": "tomato::early_blight",
+   "predicted": "tomato::target_spot",
+   "count": 5
+  },
+  {
+   "truth": "groundnut::early_leaf_spot",
+   "predicted": "groundnut::healthy",
+   "count": 4
+  },
+  {
+   "truth": "tomato::late_blight",
+   "predicted": "tomato::early_blight",
+   "count": 3
+  },
+  {
+   "truth": "tomato::target_spot",
+   "predicted": "tomato::healthy",
+   "count": 3
+  },
+  {
+   "truth": "rice::bacterial_leaf_blight",
+   "predicted": "rice::tungro",
+   "count": 3
+  },
+  {
+   "truth": "rice::brown_spot",
+   "predicted": "rice::tungro",
+   "count": 3
+  },
+  {
+   "truth": "rice::bacterial_leaf_blight",
+   "predicted": "rice::brown_spot",
+   "count": 3
+  },
+  {
+   "truth": "groundnut::late_leaf_spot",
+   "predicted": "groundnut::early_leaf_spot",
+   "count": 3
+  },
+  {
+   "truth": "apple::healthy",
+   "predicted": "soybean::healthy",
+   "count": 2
+  },
+  {
+   "truth": "chilli::bacterial_leaf_spot",
+   "predicted": "citrus::greening",
+   "count": 2
+  },
+  {
+   "truth": "tomato::early_blight",
+   "predicted": "tomato::septoria_leaf_spot",
+   "count": 2
+  },
+  {
+   "truth": "tomato::spider_mite_damage",
+   "predicted": "tomato::target_spot",
+   "count": 2
+  },
+  {
+   "truth": "rice::brown_spot",
+   "predicted": "rice::leaf_smut",
+   "count": 2
+  },
+  {
+   "truth": "groundnut::healthy",
+   "predicted": "cotton::healthy",
+   "count": 2
+  },
+  {
+   "truth": "groundnut::healthy",
+   "predicted": "cotton::leaf_curl_virus",
+   "count": 2
+  },
+  {
+   "truth": "apple::apple_scab",
+   "predicted": "tomato::late_blight",
+   "count": 1
+  },
+  {
+   "truth": "maize::gray_leaf_spot",
+   "predicted": "maize::northern_leaf_blight",
+   "count": 1
+  }
+ ],
+ "measuredAt": "2026-12-10T21:26:05.183998"
+}

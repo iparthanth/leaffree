@@ -10,5 +10,6 @@ testimg/
 scratch-*.mjs
 scratch-*.js
 *.log
+__pycache__/
 .DS_Store
 download.done

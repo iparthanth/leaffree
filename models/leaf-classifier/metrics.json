@@ -2,12 +2,12 @@
  "dataset": "PlantVillage held-out test split",
  "images": 90,
  "cropAccuracy": 0.944,
- "diseaseAccuracy": 0.9,
- "pipelineAccuracy": 0.867,
- "reviewRate": 0.233,
- "trainedModelShare": 0.978,
+ "diseaseAccuracy": 0.911,
+ "pipelineAccuracy": 0.9,
+ "reviewRate": 0.1,
+ "trainedModelShare": 0.956,
  "failures": 0,
- "measuredAt": "2026-12-10T16:26:14.462Z",
+ "measuredAt": "2026-12-10T21:29:19.937Z",
  "notes": "PlantVillage test images are clean single leaves on plain backgrounds. Field accuracy will be lower.",
  "rows": [
   {
@@ -18,8 +18,8 @@
    "disease": "apple_scab",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9813,
-   "diseaseScore": 0.9813
+   "cropScore": 0.9954,
+   "diseaseScore": 0.9954
   },
   {
    "label": "Apple___Apple_scab",
@@ -28,88 +28,88 @@
    "crop": "apple",
    "disease": "apple_scab",
    "source": "trained",
-   "status": "review",
-   "cropScore": 0.686,
-   "diseaseScore": 0.686
+   "status": "auto",
+   "cropScore": 0.8253,
+   "diseaseScore": 0.8253
   },
   {
    "label": "Apple___Apple_scab",
    "file": "3.jpg",
    "truth": "apple/apple_scab",
-   "crop": "apple",
-   "disease": "healthy",
-   "source": "trained",
-   "status": "auto",
-   "cropScore": 0.7678,
-   "diseaseScore": 0.7678
-  },
-  {
-   "label": "Apple___Black_rot",
-   "file": "1.jpg",
-   "truth": "apple/black_rot",
-   "crop": "apple",
-   "disease": "black_rot",
-   "source": "trained",
-   "status": "auto",
-   "cropScore": 0.9318,
-   "diseaseScore": 0.9318
-  },
-  {
-   "label": "Apple___Black_rot",
-   "file": "2.jpg",
-   "truth": "apple/black_rot",
-   "crop": "apple",
-   "disease": "black_rot",
-   "source": "trained",
-   "status": "auto",
-   "cropScore": 0.9185,
-   "diseaseScore": 0.9185
-  },
-  {
-   "label": "Apple___Black_rot",
-   "file": "3.jpg",
-   "truth": "apple/black_rot",
-   "crop": "apple",
-   "disease": "black_rot",
-   "source": "trained",
-   "status": "auto",
-   "cropScore": 0.9918,
-   "diseaseScore": 0.9918
-  },
-  {
-   "label": "Apple___Cedar_apple_rust",
-   "file": "1.jpg",
-   "truth": "apple/cedar_apple_rust",
-   "crop": "apple",
-   "disease": "cedar_apple_rust",
-   "source": "trained",
+   "crop": "mango",
+   "disease": "sooty_mould",
+   "source": "zero-shot",
    "status": "review",
-   "cropScore": 0.7023,
-   "diseaseScore": 0.7023
+   "cropScore": 0.1309,
+   "diseaseScore": 0.3562
   },
   {
-   "label": "Apple___Cedar_apple_rust",
-   "file": "2.jpg",
-   "truth": "apple/cedar_apple_rust",
+   "label": "Apple___Black_rot",
+   "file": "1.jpg",
+   "truth": "apple/black_rot",
    "crop": "apple",
-   "disease": "cedar_apple_rust",
+   "disease": "black_rot",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.994,
-   "diseaseScore": 0.994
+   "cropScore": 0.8923,
+   "diseaseScore": 0.8923
   },
   {
-   "label": "Apple___Cedar_apple_rust",
-   "file": "3.jpg",
-   "truth": "apple/cedar_apple_rust",
+   "label": "Apple___Black_rot",
+   "file": "2.jpg",
+   "truth": "apple/black_rot",
    "crop": "apple",
-   "disease": "cedar_apple_rust",
+   "disease": "black_rot",
+   "source": "trained",
+   "status": "auto",
+   "cropScore": 0.7918,
+   "diseaseScore": 0.7918
+  },
+  {
+   "label": "Apple___Black_rot",
+   "file": "3.jpg",
+   "truth": "apple/black_rot",
+   "crop": "apple",
+   "disease": "black_rot",
    "source": "trained",
    "status": "auto",
    "cropScore": 0.98,
    "diseaseScore": 0.98
   },
   {
+   "label": "Apple___Cedar_apple_rust",
+   "file": "1.jpg",
+   "truth": "apple/cedar_apple_rust",
+   "crop": "soybean",
+   "disease": "rust",
+   "source": "zero-shot",
+   "status": "review",
+   "cropScore": 0.1705,
+   "diseaseScore": 0.3591
+  },
+  {
+   "label": "Apple___Cedar_apple_rust",
+   "file": "2.jpg",
+   "truth": "apple/cedar_apple_rust",
+   "crop": "apple",
+   "disease": "cedar_apple_rust",
+   "source": "trained",
+   "status": "auto",
+   "cropScore": 0.9727,
+   "diseaseScore": 0.9727
+  },
+  {
+   "label": "Apple___Cedar_apple_rust",
+   "file": "3.jpg",
+   "truth": "apple/cedar_apple_rust",
+   "crop": "apple",
+   "disease": "cedar_apple_rust",
+   "source": "trained",
+   "status": "auto",
+   "cropScore": 0.9838,
+   "diseaseScore": 0.9838
+  },
+  {
    "label": "Apple___healthy",
    "file": "1.jpg",
    "truth": "apple/healthy",
@@ -117,8 +117,8 @@
    "disease": "healthy",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9266,
-   "diseaseScore": 0.9266
+   "cropScore": 0.8787,
+   "diseaseScore": 0.8787
   },
   {
    "label": "Apple___healthy",
@@ -128,8 +128,8 @@
    "disease": "healthy",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.8373,
-   "diseaseScore": 0.8373
+   "cropScore": 0.7756,
+   "diseaseScore": 0.7756
   },
   {
    "label": "Apple___healthy",
@@ -139,8 +139,8 @@
    "disease": "healthy",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9608,
-   "diseaseScore": 0.9608
+   "cropScore": 0.9706,
+   "diseaseScore": 0.9706
   },
   {
    "label": "Corn_(maize)___Cercospora_leaf_spot_Gray_leaf_spot",
@@ -150,8 +150,8 @@
    "disease": "gray_leaf_spot",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.87,
-   "diseaseScore": 0.87
+   "cropScore": 0.931,
+   "diseaseScore": 0.931
   },
   {
    "label": "Corn_(maize)___Cercospora_leaf_spot_Gray_leaf_spot",
@@ -161,8 +161,8 @@
    "disease": "gray_leaf_spot",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9819,
-   "diseaseScore": 0.9819
+   "cropScore": 0.9855,
+   "diseaseScore": 0.9855
   },
   {
    "label": "Corn_(maize)___Cercospora_leaf_spot_Gray_leaf_spot",
@@ -172,8 +172,8 @@
    "disease": "gray_leaf_spot",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9849,
-   "diseaseScore": 0.9849
+   "cropScore": 0.9724,
+   "diseaseScore": 0.9724
   },
   {
    "label": "Corn_(maize)___Common_rust_",
@@ -183,8 +183,8 @@
    "disease": "common_rust",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9905,
-   "diseaseScore": 0.9905
+   "cropScore": 0.9763,
+   "diseaseScore": 0.9763
   },
   {
    "label": "Corn_(maize)___Common_rust_",
@@ -194,8 +194,8 @@
    "disease": "common_rust",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9902,
-   "diseaseScore": 0.9902
+   "cropScore": 0.9917,
+   "diseaseScore": 0.9917
   },
   {
    "label": "Corn_(maize)___Common_rust_",
@@ -205,8 +205,8 @@
    "disease": "common_rust",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9756,
-   "diseaseScore": 0.9756
+   "cropScore": 0.9714,
+   "diseaseScore": 0.9714
   },
   {
    "label": "Corn_(maize)___healthy",
@@ -216,8 +216,8 @@
    "disease": "healthy",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.8736,
-   "diseaseScore": 0.8736
+   "cropScore": 0.9134,
+   "diseaseScore": 0.9134
   },
   {
    "label": "Corn_(maize)___healthy",
@@ -227,8 +227,8 @@
    "disease": "healthy",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.919,
-   "diseaseScore": 0.919
+   "cropScore": 0.9754,
+   "diseaseScore": 0.9754
   },
   {
    "label": "Corn_(maize)___healthy",
@@ -238,19 +238,19 @@
    "disease": "healthy",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9814,
-   "diseaseScore": 0.9814
+   "cropScore": 0.9639,
+   "diseaseScore": 0.9639
   },
   {
    "label": "Corn_(maize)___Northern_Leaf_Blight",
    "file": "1.jpg",
    "truth": "maize/northern_leaf_blight",
    "crop": "maize",
-   "disease": "gray_leaf_spot",
+   "disease": "northern_leaf_blight",
    "source": "trained",
-   "status": "review",
-   "cropScore": 0.5061,
-   "diseaseScore": 0.5061
+   "status": "auto",
+   "cropScore": 0.9445,
+   "diseaseScore": 0.9445
   },
   {
    "label": "Corn_(maize)___Northern_Leaf_Blight",
@@ -260,19 +260,19 @@
    "disease": "northern_leaf_blight",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.8456,
-   "diseaseScore": 0.8456
+   "cropScore": 0.9196,
+   "diseaseScore": 0.9196
   },
   {
    "label": "Corn_(maize)___Northern_Leaf_Blight",
    "file": "3.jpg",
    "truth": "maize/northern_leaf_blight",
    "crop": "maize",
-   "disease": "gray_leaf_spot",
+   "disease": "northern_leaf_blight",
    "source": "trained",
-   "status": "review",
-   "cropScore": 0.7146,
-   "diseaseScore": 0.7146
+   "status": "auto",
+   "cropScore": 0.7574,
+   "diseaseScore": 0.7574
   },
   {
    "label": "Grape___Black_rot",
@@ -281,20 +281,20 @@
    "crop": "grape",
    "disease": "black_rot",
    "source": "trained",
-   "status": "review",
-   "cropScore": 0.7302,
-   "diseaseScore": 0.7302
+   "status": "auto",
+   "cropScore": 0.8307,
+   "diseaseScore": 0.8307
   },
   {
    "label": "Grape___Black_rot",
    "file": "2.jpg",
    "truth": "grape/black_rot",
    "crop": "grape",
-   "disease": "esca",
+   "disease": "black_rot",
    "source": "trained",
    "status": "review",
-   "cropScore": 0.4949,
-   "diseaseScore": 0.4949
+   "cropScore": 0.4691,
+   "diseaseScore": 0.4691
   },
   {
    "label": "Grape___Black_rot",
@@ -304,8 +304,8 @@
    "disease": "black_rot",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.8315,
-   "diseaseScore": 0.8315
+   "cropScore": 0.9461,
+   "diseaseScore": 0.9461
   },
   {
    "label": "Grape___Esca_(Black_Measles)",
@@ -315,8 +315,8 @@
    "disease": "esca",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9744,
-   "diseaseScore": 0.9744
+   "cropScore": 0.9858,
+   "diseaseScore": 0.9858
   },
   {
    "label": "Grape___Esca_(Black_Measles)",
@@ -326,8 +326,8 @@
    "disease": "esca",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9804,
-   "diseaseScore": 0.9804
+   "cropScore": 0.9695,
+   "diseaseScore": 0.9695
   },
   {
    "label": "Grape___Esca_(Black_Measles)",
@@ -337,8 +337,8 @@
    "disease": "esca",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9148,
-   "diseaseScore": 0.9148
+   "cropScore": 0.9626,
+   "diseaseScore": 0.9626
   },
   {
    "label": "Grape___healthy",
@@ -348,8 +348,8 @@
    "disease": "healthy",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9768,
-   "diseaseScore": 0.9768
+   "cropScore": 0.986,
+   "diseaseScore": 0.986
   },
   {
    "label": "Grape___healthy",
@@ -359,8 +359,8 @@
    "disease": "healthy",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9092,
-   "diseaseScore": 0.9092
+   "cropScore": 0.9613,
+   "diseaseScore": 0.9613
   },
   {
    "label": "Grape___healthy",
@@ -370,8 +370,8 @@
    "disease": "healthy",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.954,
-   "diseaseScore": 0.954
+   "cropScore": 0.9937,
+   "diseaseScore": 0.9937
   },
   {
    "label": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
@@ -381,8 +381,8 @@
    "disease": "leaf_spot",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9824,
-   "diseaseScore": 0.9824
+   "cropScore": 0.9241,
+   "diseaseScore": 0.9241
   },
   {
    "label": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
@@ -392,8 +392,8 @@
    "disease": "leaf_spot",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.7632,
-   "diseaseScore": 0.7632
+   "cropScore": 0.9597,
+   "diseaseScore": 0.9597
   },
   {
    "label": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
@@ -403,8 +403,8 @@
    "disease": "leaf_spot",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9796,
-   "diseaseScore": 0.9796
+   "cropScore": 0.9866,
+   "diseaseScore": 0.9866
   },
   {
    "label": "Orange___Haunglongbing_(Citrus_greening)",
@@ -414,8 +414,8 @@
    "disease": "greening",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9136,
-   "diseaseScore": 0.9136
+   "cropScore": 0.9,
+   "diseaseScore": 0.9
   },
   {
    "label": "Orange___Haunglongbing_(Citrus_greening)",
@@ -425,8 +425,8 @@
    "disease": "greening",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.8568,
-   "diseaseScore": 0.8568
+   "cropScore": 0.8243,
+   "diseaseScore": 0.8243
   },
   {
    "label": "Orange___Haunglongbing_(Citrus_greening)",
@@ -436,8 +436,8 @@
    "disease": "greening",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.8349,
-   "diseaseScore": 0.8349
+   "cropScore": 0.8701,
+   "diseaseScore": 0.8701
   },
   {
    "label": "Pepper,_bell___Bacterial_spot",
@@ -447,8 +447,8 @@
    "disease": "bacterial_leaf_spot",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.8535,
-   "diseaseScore": 0.8535
+   "cropScore": 0.9544,
+   "diseaseScore": 0.9544
   },
   {
    "label": "Pepper,_bell___Bacterial_spot",
@@ -458,8 +458,8 @@
    "disease": "bacterial_leaf_spot",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.8062,
-   "diseaseScore": 0.8062
+   "cropScore": 0.9778,
+   "diseaseScore": 0.9778
   },
   {
    "label": "Pepper,_bell___Bacterial_spot",
@@ -468,15 +468,158 @@
    "crop": "chilli",
    "disease": "bacterial_leaf_spot",
    "source": "trained",
-   "status": "review",
-   "cropScore": 0.6262,
-   "diseaseScore": 0.6262
+   "status": "auto",
+   "cropScore": 0.8398,
+   "diseaseScore": 0.8398
   },
   {
    "label": "Pepper,_bell___healthy",
    "file": "1.jpg",
    "truth": "chilli/healthy",
    "crop": "chilli",
+   "disease": "healthy",
+   "source": "trained",
+   "status": "auto",
+   "cropScore": 0.9089,
+   "diseaseScore": 0.9089
+  },
+  {
+   "label": "Pepper,_bell___healthy",
+   "file": "2.jpg",
+   "truth": "chilli/healthy",
+   "crop": "chilli",
+   "disease": "healthy",
+   "source": "trained",
+   "status": "auto",
+   "cropScore": 0.9024,
+   "diseaseScore": 0.9024
+  },
+  {
+   "label": "Pepper,_bell___healthy",
+   "file": "3.jpg",
+   "truth": "chilli/healthy",
+   "crop": "chilli",
+   "disease": "healthy",
+   "source": "trained",
+   "status": "auto",
+   "cropScore": 0.9145,
+   "diseaseScore": 0.9145
+  },
+  {
+   "label": "Potato___Early_blight",
+   "file": "1.jpg",
+   "truth": "potato/early_blight",
+   "crop": "potato",
+   "disease": "early_blight",
+   "source": "trained",
+   "status": "auto",
+   "cropScore": 0.9756,
+   "diseaseScore": 0.9756
+  },
+  {
+   "label": "Potato___Early_blight",
+   "file": "2.jpg",
+   "truth": "potato/early_blight",
+   "crop": "potato",
+   "disease": "early_blight",
+   "source": "trained",
+   "status": "auto",
+   "cropScore": 0.9811,
+   "diseaseScore": 0.9811
+  },
+  {
+   "label": "Potato___Early_blight",
+   "file": "3.jpg",
+   "truth": "potato/early_blight",
+   "crop": "potato",
+   "disease": "early_blight",
+   "source": "trained",
+   "status": "auto",
+   "cropScore": 0.9751,
+   "diseaseScore": 0.9751
+  },
+  {
+   "label": "Potato___healthy",
+   "file": "1.jpg",
+   "truth": "potato/healthy",
+   "crop": "potato",
+   "disease": "healthy",
+   "source": "trained",
+   "status": "auto",
+   "cropScore": 0.9219,
+   "diseaseScore": 0.9219
+  },
+  {
+   "label": "Potato___healthy",
+   "file": "2.jpg",
+   "truth": "potato/healthy",
+   "crop": "potato",
+   "disease": "healthy",
+   "source": "trained",
+   "status": "auto",
+   "cropScore": 0.8731,
+   "diseaseScore": 0.8731
+  },
+  {
+   "label": "Potato___healthy",
+   "file": "3.jpg",
+   "truth": "potato/healthy",
+   "crop": "soybean",
+   "disease": "healthy",
+   "source": "trained",
+   "status": "auto",
+   "cropScore": 0.8282,
+   "diseaseScore": 0.8282
+  },
+  {
+   "label": "Potato___Late_blight",
+   "file": "1.jpg",
+   "truth": "potato/late_blight",
+   "crop": "potato",
+   "disease": "late_blight",
+   "source": "trained",
+   "status": "auto",
+   "cropScore": 0.9585,
+   "diseaseScore": 0.9585
+  },
+  {
+   "label": "Potato___Late_blight",
+   "file": "2.jpg",
+   "truth": "potato/late_blight",
+   "crop": "potato",
+   "disease": "late_blight",
+   "source": "trained",
+   "status": "auto",
+   "cropScore": 0.9134,
+   "diseaseScore": 0.9134
+  },
+  {
+   "label": "Potato___Late_blight",
+   "file": "3.jpg",
+   "truth": "potato/late_blight",
+   "crop": "potato",
+   "disease": "late_blight",
+   "source": "trained",
+   "status": "auto",
+   "cropScore": 0.9599,
+   "diseaseScore": 0.9599
+  },
+  {
+   "label": "Soybean___healthy",
+   "file": "1.jpg",
+   "truth": "soybean/healthy",
+   "crop": "mango",
+   "disease": "leaf_gall",
+   "source": "zero-shot",
+   "status": "review",
+   "cropScore": 0.1478,
+   "diseaseScore": 0.4557
+  },
+  {
+   "label": "Soybean___healthy",
+   "file": "2.jpg",
+   "truth": "soybean/healthy",
+   "crop": "soybean",
    "disease": "healthy",
    "source": "trained",
    "status": "auto",
@@ -484,182 +627,39 @@
    "diseaseScore": 0.8899
   },
   {
-   "label": "Pepper,_bell___healthy",
-   "file": "2.jpg",
-   "truth": "chilli/healthy",
-   "crop": "chilli",
-   "disease": "healthy",
-   "source": "trained",
-   "status": "auto",
-   "cropScore": 0.8468,
-   "diseaseScore": 0.8468
-  },
-  {
-   "label": "Pepper,_bell___healthy",
+   "label": "Soybean___healthy",
    "file": "3.jpg",
-   "truth": "chilli/healthy",
-   "crop": "chilli",
-   "disease": "healthy",
-   "source": "trained",
-   "status": "auto",
-   "cropScore": 0.9071,
-   "diseaseScore": 0.9071
-  },
-  {
-   "label": "Potato___Early_blight",
-   "file": "1.jpg",
-   "truth": "potato/early_blight",
-   "crop": "potato",
-   "disease": "early_blight",
-   "source": "trained",
-   "status": "auto",
-   "cropScore": 0.9543,
-   "diseaseScore": 0.9543
-  },
-  {
-   "label": "Potato___Early_blight",
-   "file": "2.jpg",
-   "truth": "potato/early_blight",
-   "crop": "potato",
-   "disease": "early_blight",
-   "source": "trained",
-   "status": "auto",
-   "cropScore": 0.9655,
-   "diseaseScore": 0.9655
-  },
-  {
-   "label": "Potato___Early_blight",
-   "file": "3.jpg",
-   "truth": "potato/early_blight",
-   "crop": "potato",
-   "disease": "early_blight",
-   "source": "trained",
-   "status": "auto",
-   "cropScore": 0.9815,
-   "diseaseScore": 0.9815
-  },
-  {
-   "label": "Potato___healthy",
-   "file": "1.jpg",
-   "truth": "potato/healthy",
-   "crop": "potato",
-   "disease": "healthy",
-   "source": "trained",
-   "status": "auto",
-   "cropScore": 0.9555,
-   "diseaseScore": 0.9555
-  },
-  {
-   "label": "Potato___healthy",
-   "file": "2.jpg",
-   "truth": "potato/healthy",
-   "crop": "potato",
-   "disease": "healthy",
-   "source": "trained",
-   "status": "auto",
-   "cropScore": 0.8384,
-   "diseaseScore": 0.8384
-  },
-  {
-   "label": "Potato___healthy",
-   "file": "3.jpg",
-   "truth": "potato/healthy",
+   "truth": "soybean/healthy",
    "crop": "soybean",
    "disease": "healthy",
    "source": "trained",
-   "status": "review",
-   "cropScore": 0.6133,
-   "diseaseScore": 0.6133
+   "status": "auto",
+   "cropScore": 0.9841,
+   "diseaseScore": 0.9841
   },
   {
-   "label": "Potato___Late_blight",
+   "label": "Squash___Powdery_mildew",
    "file": "1.jpg",
-   "truth": "potato/late_blight",
-   "crop": "potato",
-   "disease": "late_blight",
+   "truth": "pumpkin/powdery_mildew",
+   "crop": "pumpkin",
+   "disease": "powdery_mildew",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9223,
-   "diseaseScore": 0.9223
+   "cropScore": 0.9704,
+   "diseaseScore": 0.9704
   },
   {
-   "label": "Potato___Late_blight",
+   "label": "Squash___Powdery_mildew",
    "file": "2.jpg",
-   "truth": "potato/late_blight",
-   "crop": "potato",
-   "disease": "late_blight",
-   "source": "trained",
-   "status": "auto",
-   "cropScore": 0.9829,
-   "diseaseScore": 0.9829
-  },
-  {
-   "label": "Potato___Late_blight",
-   "file": "3.jpg",
-   "truth": "potato/late_blight",
-   "crop": "potato",
-   "disease": "late_blight",
+   "truth": "pumpkin/powdery_mildew",
+   "crop": "pumpkin",
+   "disease": "powdery_mildew",
    "source": "trained",
    "status": "auto",
    "cropScore": 0.9501,
    "diseaseScore": 0.9501
   },
   {
-   "label": "Soybean___healthy",
-   "file": "1.jpg",
-   "truth": "soybean/healthy",
-   "crop": "chilli",
-   "disease": "healthy",
-   "source": "trained",
-   "status": "review",
-   "cropScore": 0.6146,
-   "diseaseScore": 0.6146
-  },
-  {
-   "label": "Soybean___healthy",
-   "file": "2.jpg",
-   "truth": "soybean/healthy",
-   "crop": "soybean",
-   "disease": "healthy",
-   "source": "trained",
-   "status": "review",
-   "cropScore": 0.5025,
-   "diseaseScore": 0.5025
-  },
-  {
-   "label": "Soybean___healthy",
-   "file": "3.jpg",
-   "truth": "soybean/healthy",
-   "crop": "soybean",
-   "disease": "healthy",
-   "source": "trained",
-   "status": "auto",
-   "cropScore": 0.9725,
-   "diseaseScore": 0.9725
-  },
-  {
-   "label": "Squash___Powdery_mildew",
-   "file": "1.jpg",
-   "truth": "pumpkin/powdery_mildew",
-   "crop": "pumpkin",
-   "disease": "powdery_mildew",
-   "source": "trained",
-   "status": "auto",
-   "cropScore": 0.9326,
-   "diseaseScore": 0.9326
-  },
-  {
-   "label": "Squash___Powdery_mildew",
-   "file": "2.jpg",
-   "truth": "pumpkin/powdery_mildew",
-   "crop": "pumpkin",
-   "disease": "powdery_mildew",
-   "source": "trained",
-   "status": "auto",
-   "cropScore": 0.8665,
-   "diseaseScore": 0.8665
-  },
-  {
    "label": "Squash___Powdery_mildew",
    "file": "3.jpg",
    "truth": "pumpkin/powdery_mildew",
@@ -667,8 +667,8 @@
    "disease": "powdery_mildew",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9191,
-   "diseaseScore": 0.9191
+   "cropScore": 0.9639,
+   "diseaseScore": 0.9639
   },
   {
    "label": "Tomato___Bacterial_spot",
@@ -678,8 +678,8 @@
    "disease": "bacterial_spot",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.8886,
-   "diseaseScore": 0.8886
+   "cropScore": 0.9847,
+   "diseaseScore": 0.9847
   },
   {
    "label": "Tomato___Bacterial_spot",
@@ -689,8 +689,8 @@
    "disease": "bacterial_spot",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9421,
-   "diseaseScore": 0.9421
+   "cropScore": 0.9843,
+   "diseaseScore": 0.9843
   },
   {
    "label": "Tomato___Bacterial_spot",
@@ -700,8 +700,8 @@
    "disease": "target_spot",
    "source": "trained",
    "status": "review",
-   "cropScore": 0.5839,
-   "diseaseScore": 0.5839
+   "cropScore": 0.6837,
+   "diseaseScore": 0.6837
   },
   {
    "label": "Tomato___Early_blight",
@@ -710,9 +710,9 @@
    "crop": "tomato",
    "disease": "target_spot",
    "source": "trained",
-   "status": "auto",
-   "cropScore": 0.8011,
-   "diseaseScore": 0.8011
+   "status": "review",
+   "cropScore": 0.7245,
+   "diseaseScore": 0.7245
   },
   {
    "label": "Tomato___Early_blight",
@@ -732,9 +732,9 @@
    "crop": "tomato",
    "disease": "early_blight",
    "source": "trained",
-   "status": "review",
-   "cropScore": 0.5919,
-   "diseaseScore": 0.5919
+   "status": "auto",
+   "cropScore": 0.922,
+   "diseaseScore": 0.922
   },
   {
    "label": "Tomato___healthy",
@@ -744,8 +744,8 @@
    "disease": "healthy",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9906,
-   "diseaseScore": 0.9906
+   "cropScore": 0.9928,
+   "diseaseScore": 0.9928
   },
   {
    "label": "Tomato___healthy",
@@ -755,8 +755,8 @@
    "disease": "healthy",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9254,
-   "diseaseScore": 0.9254
+   "cropScore": 0.9815,
+   "diseaseScore": 0.9815
   },
   {
    "label": "Tomato___healthy",
@@ -766,19 +766,19 @@
    "disease": "healthy",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9756,
-   "diseaseScore": 0.9756
+   "cropScore": 0.9691,
+   "diseaseScore": 0.9691
   },
   {
    "label": "Tomato___Late_blight",
    "file": "1.jpg",
    "truth": "tomato/late_blight",
-   "crop": "potato",
+   "crop": "tomato",
    "disease": "late_blight",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.7925,
-   "diseaseScore": 0.7925
+   "cropScore": 0.8713,
+   "diseaseScore": 0.8713
   },
   {
    "label": "Tomato___Late_blight",
@@ -788,8 +788,8 @@
    "disease": "late_blight",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.7814,
-   "diseaseScore": 0.7814
+   "cropScore": 0.8191,
+   "diseaseScore": 0.8191
   },
   {
    "label": "Tomato___Late_blight",
@@ -799,8 +799,8 @@
    "disease": "late_blight",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.8796,
-   "diseaseScore": 0.8796
+   "cropScore": 0.9569,
+   "diseaseScore": 0.9569
   },
   {
    "label": "Tomato___Leaf_Mold",
@@ -810,19 +810,19 @@
    "disease": "leaf_mold",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9598,
-   "diseaseScore": 0.9598
+   "cropScore": 0.9899,
+   "diseaseScore": 0.9899
   },
   {
    "label": "Tomato___Leaf_Mold",
    "file": "2.jpg",
    "truth": "tomato/leaf_mold",
-   "crop": "apple",
-   "disease": "mosaic",
-   "source": "zero-shot",
+   "crop": "tomato",
+   "disease": "spider_mite_damage",
+   "source": "trained",
    "status": "review",
-   "cropScore": 0.0956,
-   "diseaseScore": 0.3869
+   "cropScore": 0.5223,
+   "diseaseScore": 0.5223
   },
   {
    "label": "Tomato___Leaf_Mold",
@@ -832,8 +832,8 @@
    "disease": "leaf_mold",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.8984,
-   "diseaseScore": 0.8984
+   "cropScore": 0.9085,
+   "diseaseScore": 0.9085
   },
   {
    "label": "Tomato___Septoria_leaf_spot",
@@ -842,9 +842,9 @@
    "crop": "tomato",
    "disease": "septoria_leaf_spot",
    "source": "trained",
-   "status": "review",
-   "cropScore": 0.5952,
-   "diseaseScore": 0.5952
+   "status": "auto",
+   "cropScore": 0.9735,
+   "diseaseScore": 0.9735
   },
   {
    "label": "Tomato___Septoria_leaf_spot",
@@ -853,9 +853,9 @@
    "crop": "tomato",
    "disease": "septoria_leaf_spot",
    "source": "trained",
-   "status": "review",
-   "cropScore": 0.5506,
-   "diseaseScore": 0.5506
+   "status": "auto",
+   "cropScore": 0.8755,
+   "diseaseScore": 0.8755
   },
   {
    "label": "Tomato___Septoria_leaf_spot",
@@ -865,8 +865,8 @@
    "disease": "septoria_leaf_spot",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9721,
-   "diseaseScore": 0.9721
+   "cropScore": 0.9935,
+   "diseaseScore": 0.9935
   },
   {
    "label": "Tomato___Spider_mites_Two-spotted_spider_mite",
@@ -876,8 +876,8 @@
    "disease": "spider_mite_damage",
    "source": "trained",
    "status": "review",
-   "cropScore": 0.7346,
-   "diseaseScore": 0.7346
+   "cropScore": 0.6857,
+   "diseaseScore": 0.6857
   },
   {
    "label": "Tomato___Spider_mites_Two-spotted_spider_mite",
@@ -886,9 +886,9 @@
    "crop": "tomato",
    "disease": "spider_mite_damage",
    "source": "trained",
-   "status": "review",
-   "cropScore": 0.5764,
-   "diseaseScore": 0.5764
+   "status": "auto",
+   "cropScore": 0.9837,
+   "diseaseScore": 0.9837
   },
   {
    "label": "Tomato___Spider_mites_Two-spotted_spider_mite",
@@ -898,8 +898,8 @@
    "disease": "spider_mite_damage",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.8917,
-   "diseaseScore": 0.8917
+   "cropScore": 0.9298,
+   "diseaseScore": 0.9298
   },
   {
    "label": "Tomato___Target_Spot",
@@ -909,8 +909,8 @@
    "disease": "target_spot",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9481,
-   "diseaseScore": 0.9481
+   "cropScore": 0.9865,
+   "diseaseScore": 0.9865
   },
   {
    "label": "Tomato___Target_Spot",
@@ -920,8 +920,8 @@
    "disease": "target_spot",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9192,
-   "diseaseScore": 0.9192
+   "cropScore": 0.9707,
+   "diseaseScore": 0.9707
   },
   {
    "label": "Tomato___Target_Spot",
@@ -931,8 +931,8 @@
    "disease": "target_spot",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.7824,
-   "diseaseScore": 0.7824
+   "cropScore": 0.8907,
+   "diseaseScore": 0.8907
   },
   {
    "label": "Tomato___Tomato_mosaic_virus",
@@ -942,8 +942,8 @@
    "disease": "mosaic_virus",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.963,
-   "diseaseScore": 0.963
+   "cropScore": 0.9395,
+   "diseaseScore": 0.9395
   },
   {
    "label": "Tomato___Tomato_mosaic_virus",
@@ -953,8 +953,8 @@
    "disease": "mosaic_virus",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.8532,
-   "diseaseScore": 0.8532
+   "cropScore": 0.9534,
+   "diseaseScore": 0.9534
   },
   {
    "label": "Tomato___Tomato_mosaic_virus",
@@ -963,9 +963,9 @@
    "crop": "tomato",
    "disease": "mosaic_virus",
    "source": "trained",
-   "status": "review",
-   "cropScore": 0.4939,
-   "diseaseScore": 0.4939
+   "status": "auto",
+   "cropScore": 0.8477,
+   "diseaseScore": 0.8477
   },
   {
    "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
@@ -974,9 +974,9 @@
    "crop": "tomato",
    "disease": "yellow_leaf_curl",
    "source": "trained",
-   "status": "review",
-   "cropScore": 0.6089,
-   "diseaseScore": 0.6089
+   "status": "auto",
+   "cropScore": 0.8659,
+   "diseaseScore": 0.8659
   },
   {
    "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
@@ -986,8 +986,8 @@
    "disease": "spider_mite_damage",
    "source": "trained",
    "status": "auto",
-   "cropScore": 0.9334,
-   "diseaseScore": 0.9334
+   "cropScore": 0.8657,
+   "diseaseScore": 0.8657
   },
   {
    "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
@@ -996,9 +996,9 @@
    "crop": "tomato",
    "disease": "yellow_leaf_curl",
    "source": "trained",
-   "status": "review",
-   "cropScore": 0.6467,
-   "diseaseScore": 0.6467
+   "status": "auto",
+   "cropScore": 0.9643,
+   "diseaseScore": 0.9643
   }
  ]
 }
